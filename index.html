@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repair This Broken Login System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <section class="workbench" aria-label="Broken login system repair demo">
+      <form class="login-card" id="login-form" novalidate>
+        <h1>LOGIN SYSTEM</h1>
+        <div class="slot username-slot" id="username-slot"></div>
+        <div class="slot password-slot" id="password-slot"></div>
+        <div class="slot button-slot" id="button-slot"></div>
+      </form>
+
+      <div class="repair-pieces" id="repair-pieces">
+        <label class="piece username-piece" id="username-piece">
+          <span class="sr-only">Username</span>
+          <input id="username" form="login-form" type="text" placeholder="Username" autocomplete="username" spellcheck="false">
+        </label>
+
+        <label class="piece password-piece" id="password-piece">
+          <span class="sr-only">Password</span>
+          <input id="password" form="login-form" type="password" placeholder="Password" autocomplete="current-password">
+        </label>
+
+        <button class="login-btn" id="login-btn" type="submit" form="login-form">LOGIN</button>
+      </div>
+    </section>
+
+    <section class="instructions">
+      <p class="eyebrow">INTERACTIVE UI REPAIR</p>
+      <h2>Fix the broken login system</h2>
+      <p>Enter the demo credentials to snap each floating piece back into its slot.</p>
+      <div class="credential-hint">
+        <span>Demo username</span><code>designcodewithAV</code>
+        <span>Demo password</span><code>12345</code>
+      </div>
+      <button class="reset-btn" id="reset-btn" type="button">Reset broken UI</button>
+    </section>
+    <footer>REPAIR THE UI · COMPLETE THE LOGIN</footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
